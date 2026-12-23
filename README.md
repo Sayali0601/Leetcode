@@ -11,6 +11,7 @@ Practice questions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Sayali0601/Leetcode/tree/master/0001-two-sum) |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sayali0601/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 ## Linked List
 |  |
 | ------- |
@@ -23,4 +24,12 @@ Practice questions
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Sayali0601/Leetcode/tree/master/0002-add-two-numbers) |
+## String
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sayali0601/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+## Sliding Window
+|  |
+| ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/Sayali0601/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 <!---LeetCode Topics End-->
